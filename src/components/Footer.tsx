@@ -17,14 +17,14 @@ export default function Footer() {
               <div className="relative w-12 h-12 rounded-full overflow-hidden border border-sage-500 bg-white flex-shrink-0 shadow-xs">
                 <Image
                   src="/images/logo-icon.png"
-                  alt="Deepa Kanwaar Mental Health Logo"
+                  alt="Psychologist Deepa Logo"
                   fill
                   className="object-cover"
                 />
               </div>
               <div>
                 <span className="font-serif font-bold text-2xl text-white block tracking-tight">
-                  DEEPA KANWAAR
+                  DEEPA
                 </span>
                 <span className="text-xs uppercase tracking-widest text-ochre-300 font-bold">
                   Counselling Psychologist &bull; Allied Health Provider
@@ -55,7 +55,7 @@ export default function Footer() {
               </li>
               <li>
                 <a href="#about" className="hover:text-ochre-300 transition">
-                  About Deepa Kanwaar
+                  About Deepa
                 </a>
               </li>
               <li>
@@ -126,7 +126,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-sage-300 gap-3 text-center">
           <div>
-            &copy; 2026 Deepa Kanwaar Mental Health. All rights reserved.
+            &copy; 2026 Psychologist Deepa. All rights reserved.
           </div>
           <div className="flex items-center gap-1 text-sage-300">
             <span>Made with compassionate care for emotional well-being</span>

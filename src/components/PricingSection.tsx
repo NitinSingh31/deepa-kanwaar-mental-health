@@ -61,7 +61,7 @@ export default function PricingSection({ onBookClick, onFreeConsultClick }: Pric
               <div className="space-y-3 pt-2 text-xs sm:text-sm text-sage-800">
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-terracotta-500 flex-shrink-0 mt-0.5" />
-                  <span>15 minutes one-on-one video call with Deepa Kanwaar</span>
+                  <span>15 minutes one-on-one video call with Deepa</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-terracotta-500 flex-shrink-0 mt-0.5" />

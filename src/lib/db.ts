@@ -10,7 +10,7 @@ const APPOINTMENTS_FILE = path.join(DATA_DIR, "appointments.json");
 const SETTINGS_FILE = path.join(DATA_DIR, "settings.json");
 
 export const DEFAULT_SETTINGS: DoctorSettings = {
-  doctorName: "Deepa Kanwaar",
+  doctorName: "Deepa",
   title: "Counselling Psychologist & Allied Health Provider",
   sessionFee: 2100,
   upiId: "827deepa@okaxis",

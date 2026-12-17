@@ -327,7 +327,7 @@ export default function AdminPage() {
             <div className="relative w-16 h-16 rounded-full overflow-hidden border border-sage-200 mx-auto mb-4 bg-white">
               <Image
                 src="/images/logo-icon.png"
-                alt="Deepa Kanwaar Logo"
+                alt="Deepa Logo"
                 fill
                 className="object-cover"
               />
@@ -336,7 +336,7 @@ export default function AdminPage() {
               Doctor Admin Portal
             </h1>
             <p className="text-xs text-sage-600 mt-1">
-              Deepa Kanwaar Mental Health Management
+              Psychologist Deepa Management
             </p>
           </div>
 
@@ -364,7 +364,7 @@ export default function AdminPage() {
               </div>
               <p className="text-[11px] text-sage-500 mt-1.5 flex items-center gap-1.5">
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                <span>Restricted private portal for Deepa Kanwaar</span>
+                <span>Restricted private portal for Deepa</span>
               </p>
             </div>
 
@@ -407,7 +407,7 @@ export default function AdminPage() {
             </div>
             <div>
               <h2 className="font-serif font-bold text-base text-sage-900">
-                Doctor Portal &bull; Deepa Kanwaar
+                Doctor Portal &bull; Deepa
               </h2>
               <span className="text-[11px] text-terracotta-600 font-medium">
                 Clinic &amp; Appointments Management
@@ -695,7 +695,7 @@ export default function AdminPage() {
                         </button>
 
                         <a
-                          href={`https://wa.me/${appt.clientPhone.replace(/[^0-9]/g, "")}?text=Hello%20${encodeURIComponent(appt.clientName)},%20this%20is%20Deepa%20Kanwaar%20regarding%20your%20counseling%20session%20(Ref:%20${appt.id}).`}
+                          href={`https://wa.me/${appt.clientPhone.replace(/[^0-9]/g, "")}?text=Hello%20${encodeURIComponent(appt.clientName)},%20this%20is%20Deepa%20regarding%20your%20counseling%20session%20(Ref:%20${appt.id}).`}
                           target="_blank"
                           rel="noreferrer"
                           className="inline-flex items-center p-1.5 rounded-lg bg-[#25D366]/10 text-[#25D366] hover:bg-[#25D366] hover:text-white transition"

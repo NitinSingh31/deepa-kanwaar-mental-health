@@ -52,14 +52,14 @@ export default function Navbar({ onBookClick, onFreeConsultClick }: NavbarProps)
               <div className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-sage-200 shadow-xs flex-shrink-0 bg-white">
                 <Image
                   src="/images/logo-icon.png"
-                  alt="Deepa Kanwaar Logo Icon"
+                  alt="Deepa Logo Icon"
                   fill
                   className="object-cover group-hover:scale-105 transition duration-300"
                 />
               </div>
               <div className="flex flex-col flex-shrink-0">
                 <span className="font-serif font-bold text-[15px] sm:text-lg md:text-xl tracking-tight text-sage-900 leading-tight whitespace-nowrap">
-                  DEEPA KANWAAR
+                  DEEPA
                 </span>
                 <span className="text-[9px] sm:text-[10px] md:text-[11px] tracking-wider uppercase font-semibold text-terracotta-600 whitespace-nowrap">
                   Counselling Psychologist
@@ -89,7 +89,7 @@ export default function Navbar({ onBookClick, onFreeConsultClick }: NavbarProps)
             {/* Desktop Action Buttons */}
             <div className="hidden md:flex items-center gap-3">
               <a
-                href="https://wa.me/919877408869?text=Hello%20Deepa%20Kanwaar,%20I%20would%20like%20to%20inquire%20about%20a%20counseling%20session."
+                href="https://wa.me/919877408869?text=Hello%20Deepa,%20I%20would%20like%20to%20inquire%20about%20a%20counseling%20session."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2.5 rounded-full text-sage-700 hover:text-sage-900 hover:bg-sage-100 transition border border-sage-200"

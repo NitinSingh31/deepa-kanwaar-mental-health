@@ -70,7 +70,7 @@ const SERVICES: ServiceItem[] = [
     icon: Users,
     accentColor: "bg-ochre-100 text-ochre-800 border-ochre-200",
     description:
-      "Healing does not have to be a lonely pursuit. Guided by Deepa Kanwaar, small-group sessions create an empowering, non-judgmental space to share experiences, gain fresh perspectives, and discover that you are never truly alone.",
+      "Healing does not have to be a lonely pursuit. Guided by Deepa, small-group sessions create an empowering, non-judgmental space to share experiences, gain fresh perspectives, and discover that you are never truly alone.",
     keyAreas: [
       "Safe, Facilitated Peer Reflection & Validation",
       "Breaking Loneliness, Social Alienation & Guilt",
@@ -152,7 +152,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
             Working with All Kinds of Mental Health Issues
           </h2>
           <p className="text-base sm:text-lg text-sage-700 leading-relaxed">
-            With <strong>20+ years of dedicated clinical experience</strong>, Deepa Kanwaar provides empathetic, scientifically grounded psychological counseling across six specialized pillars—conducted 100% online with absolute confidentiality.
+            With <strong>20+ years of dedicated clinical experience</strong>, Deepa provides empathetic, scientifically grounded psychological counseling across six specialized pillars—conducted 100% online with absolute confidentiality.
           </p>
         </div>
 
@@ -238,7 +238,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
           </div>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full md:w-auto">
             <a
-              href="https://wa.me/919877408869?text=Hello%20Deepa%20Kanwaar,%20I%20would%20like%20to%20inquire%20about%20your%20services."
+              href="https://wa.me/919877408869?text=Hello%20Deepa,%20I%20would%20like%20to%20inquire%20about%20your%20services."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition"

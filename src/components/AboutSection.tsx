@@ -24,7 +24,7 @@ export default function AboutSection({ onBookClick }: AboutSectionProps) {
                 <div className="relative h-[360px] sm:h-[480px] w-full rounded-2xl overflow-hidden bg-linen-50">
                   <Image
                     src="/images/deepa-portrait.jpg"
-                    alt="Deepa Kanwaar - Psychologist"
+                    alt="Deepa - Psychologist"
                     fill
                     className="object-cover object-top"
                   />
@@ -36,7 +36,7 @@ export default function AboutSection({ onBookClick }: AboutSectionProps) {
                     &ldquo;Healing begins the moment you feel genuinely heard without judgement.&rdquo;
                   </p>
                   <p className="text-xs font-semibold text-terracotta-600 mt-1 uppercase tracking-wider">
-                    — Deepa Kanwaar
+                    — Deepa
                   </p>
                 </div>
               </div>
@@ -50,7 +50,7 @@ export default function AboutSection({ onBookClick }: AboutSectionProps) {
             </div>
 
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-sage-900 leading-tight">
-              Hello, I&apos;m Deepa Kanwaar
+              Hello, I&apos;m Deepa
             </h2>
 
             <p className="text-base text-terracotta-600 font-medium">

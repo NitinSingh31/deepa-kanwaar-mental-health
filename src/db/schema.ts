@@ -22,7 +22,7 @@ export const appointments = pgTable("appointments", {
 
 export const clinicSettings = pgTable("clinic_settings", {
   id: integer("id").primaryKey().default(1),
-  doctorName: text("doctor_name").notNull().default("Deepa Kanwaar"),
+  doctorName: text("doctor_name").notNull().default("Deepa"),
   title: text("title").notNull().default("Counselling Psychologist & Allied Health Provider"),
   sessionFee: integer("session_fee").notNull().default(2100),
   upiId: text("upi_id").notNull().default("827deepa@okaxis"),

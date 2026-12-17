@@ -447,7 +447,7 @@ export default function BookingModal({
                 Client Confidential Intake
               </h3>
               <p className="text-xs sm:text-sm text-sage-600 mt-1">
-                Your details are strictly private and shared solely with Deepa Kanwaar.
+                Your details are strictly private and shared solely with Deepa.
               </p>
             </div>
 
@@ -551,7 +551,7 @@ export default function BookingModal({
               </h3>
               <p className="text-xs sm:text-sm text-sage-600 mt-1">
                 {isFreeConsult
-                  ? "Complimentary 15-Minute introductory discovery consultation with Deepa Kanwaar."
+                  ? "Complimentary 15-Minute introductory discovery consultation with Deepa."
                   : `Total consultation fee: ₹${currentFee.toLocaleString("en-IN")} for a dedicated 60-minute session.`}
               </p>
             </div>
@@ -773,7 +773,7 @@ export default function BookingModal({
             <div className="bg-linen-100 rounded-2xl p-5 border border-sage-200 text-left space-y-3 max-w-md mx-auto">
               <div className="flex justify-between text-xs">
                 <span className="text-sage-600">Consulting Psychologist:</span>
-                <span className="font-bold text-sage-900">Deepa Kanwaar</span>
+                <span className="font-bold text-sage-900">Deepa</span>
               </div>
               <div className="flex justify-between text-xs">
                 <span className="text-sage-600">Specialty:</span>

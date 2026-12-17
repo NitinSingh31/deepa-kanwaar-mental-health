@@ -134,14 +134,14 @@ export default function Hero({ onBookClick, onFreeConsultClick }: HeroProps) {
                 <div className="relative h-[360px] sm:h-[460px] w-full rounded-2xl overflow-hidden bg-linen-100">
                   <Image
                     src="/images/deepa-portrait.jpg"
-                    alt="Deepa Kanwaar - Counselling Psychologist & Allied Health Provider"
+                    alt="Deepa - Counselling Psychologist & Allied Health Provider"
                     fill
                     priority
                     className="object-cover object-top hover:scale-102 transition duration-500"
                   />
                   {/* Subtle gradient overlay at bottom for text contrast */}
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-sage-950/80 via-sage-950/40 to-transparent p-4 sm:p-5 text-white">
-                    <p className="font-serif text-lg sm:text-xl font-bold">Deepa Kanwaar</p>
+                    <p className="font-serif text-lg sm:text-xl font-bold">Deepa</p>
                     <p className="text-xs text-ochre-200 tracking-wide font-medium">
                       Counselling Psychologist &amp; Allied Health Provider
                     </p>

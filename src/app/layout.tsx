@@ -22,15 +22,14 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://psychologistdeepa.com"),
-  title: "Deepa Kanwaar | Counselling Psychologist & Allied Health Provider",
+  title: "Psychologist Deepa | Counselling Psychologist & Allied Health Provider",
   description:
     "Transformative online psychological counseling and psychotherapy with 20+ years of clinical practice. Evidence-based care for anxiety, depression, couple therapy, and emotional healing worldwide.",
   keywords: [
-    "Deepa Kanwaar",
+    "Deepa",
     "Psychologist Deepa",
-    "Deepa Kanwaar Psychologist",
     "Counselling Psychologist Deepa",
-    "Deepa Kanwaar Mental Health",
+    "Deepa Mental Health",
     "Online Psychologist India",
     "Online Therapy Google Meet",
     "Psychotherapy online",
@@ -39,21 +38,21 @@ export const metadata: Metadata = {
     "Sexual abuse counselling",
     "counselordeepa"
   ],
-  authors: [{ name: "Deepa Kanwaar" }],
-  creator: "Deepa Kanwaar",
-  publisher: "Deepa Kanwaar Mental Health",
+  authors: [{ name: "Deepa" }],
+  creator: "Deepa",
+  publisher: "Psychologist Deepa",
   openGraph: {
-    title: "Deepa Kanwaar | Counselling Psychologist & Allied Health Provider",
+    title: "Psychologist Deepa | Counselling Psychologist & Allied Health Provider",
     description:
       "Transformative online psychological counseling and guidance with 20+ years clinical practice.",
     url: "https://psychologistdeepa.com",
-    siteName: "Deepa Kanwaar Mental Health",
+    siteName: "Psychologist Deepa",
     images: [
       {
         url: "/images/deepa-portrait.jpg",
         width: 800,
         height: 800,
-        alt: "Deepa Kanwaar - Counselling Psychologist",
+        alt: "Deepa - Counselling Psychologist",
       },
     ],
     locale: "en_IN",
@@ -61,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Deepa Kanwaar | Counselling Psychologist",
+    title: "Psychologist Deepa | Counselling Psychologist",
     description: "20+ Years Clinical Practice • Purely Online Therapy Worldwide",
     images: ["/images/deepa-portrait.jpg"],
   },
@@ -78,8 +77,8 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Physician",
-  "name": "Deepa Kanwaar",
-  "alternateName": ["Psychologist Deepa", "Deepa Kanwaar Mental Health", "counselordeepa"],
+  "name": "Deepa",
+  "alternateName": ["Psychologist Deepa", "Deepa Mental Health", "counselordeepa"],
   "url": "https://psychologistdeepa.com",
   "logo": "https://psychologistdeepa.com/images/logo-icon.png",
   "image": "https://psychologistdeepa.com/images/deepa-portrait.jpg",

@@ -19,7 +19,7 @@ const STEPS = [
   {
     step: "03",
     title: "60-Minute Guided Session",
-    description: "Engage in a calm, focused, one-on-one session with Deepa Kanwaar. Unpack feelings, explore triggers, and gain fresh perspectives.",
+    description: "Engage in a calm, focused, one-on-one session with Deepa. Unpack feelings, explore triggers, and gain fresh perspectives.",
     icon: Video,
   },
   {

@@ -57,7 +57,7 @@ export default function Home() {
       {/* Clinical Services / Specialties */}
       <ServicesSection onSelectService={(service) => handleOpenBooking(service)} />
 
-      {/* About Deepa Kanwaar */}
+      {/* About Deepa */}
       <AboutSection onBookClick={() => handleOpenBooking()} />
 
       {/* How Therapy Works */}
